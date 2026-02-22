@@ -1,0 +1,4 @@
+Dataset:
+IMDB Movies Dataset
+https://www.kaggle.com/datasets/ashishjangra27/imdb-movies-dataset
+File size: 676MB
